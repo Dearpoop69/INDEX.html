@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CBSE GK Sample Paper - Term 1</title>
+  <style>
+    /* ---------------- PRINT & PAGE SETTINGS ---------------- */
+    @page {
+      size: A4;
+      margin: 2cm;
+    }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      background: #e0e0e0; /* Grey background for screen */
+      margin: 0;
+      padding: 20px;
+      color: #000;
+    }
+    
+    /* The paper container */
+    .paper {
+      background: white;
+      width: 210mm; /* A4 width */
+      min-height: 297mm; /* A4 height */
+      margin: 0 auto;
+      padding: 20mm;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      box-sizing: border-box;
+      position: relative;
+    }
+
+    /* ---------------- HEADER STYLES ---------------- */
+    .header {
+      text-align: center;
+      border-bottom: 2px solid #000;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .school-name {
+      font-size: 22px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .exam-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .details {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    /* ---------------- CONTENT STYLES ---------------- */
+    .instructions {
+      font-size: 13px;
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+    .section-header {
+      text-align: center;
+      font-weight: bold;
+      margin: 20px 0 10px 0;
+      text-transform: uppercase;
+      text-decoration: underline;
+    }
+    .question-row {
+      display: flex;
+      margin-bottom: 12px;
+      page-break-inside: avoid;
+    }
+    .q-no {
+      width: 30px;
+      font-weight: bold;
+    }
+    .q-text {
+      flex: 1;
+    }
+    .marks {
+      width: 40px;
+      text-align: right;
+      font-weight: bold;
+    }
+    
+    /* MCQ Options */
+    .options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-top: 5px;
+      padding-left: 10px;
+      font-size: 14px;
+    }
+    
+    /* Match the Following Table */
+    table.match-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+    }
+    table.match-table td, table.match-table th {
+      border: 1px solid #000;
+      padding: 6px;
+      text-align: left;
+    }
+
+    /* ---------------- BUTTONS (HIDDEN IN PRINT) ---------------- */
+    .btn-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      font-family: sans-serif;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+
+    /* Print adjustments */
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+      .paper {
+        box-shadow: none;
+        margin: 0;
+        width: 100%;
+        height: auto;
+      }
+      .btn-container {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="btn-container">
+    <button onclick="window.print()">🖨️ Print Question Paper / Save as PDF</button>
+  </div>
+
+  <div class="paper">
+    
+    <!-- HEADER -->
+    <div class="header">
+      <div class="school-name">ST. THOMAS GLOBAL SCHOOL</div>
+      <div class="exam-title">HALF YEARLY EXAMINATION (2025-26)</div>
+      <div class="details">
+        <span>Subject: General Knowledge</span>
+        <span>Class: VI - VIII</span>
+      </div>
+      <div class="details">
+        <span>Time: 1.5 Hours</span>
+        <span>Max. Marks: 50</span>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <strong>General Instructions:</strong><br>
+      1. All questions are compulsory.<br>
+      2. The question paper consists of 4 sections: A, B, C, and D.<br>
+      3. Handwriting should be neat and clean.
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A: MULTIPLE CHOICE QUESTIONS (10 Marks)</div>
+
+    <div class="question-row">
+      <div class="q-no">1.</div>
+      <div class="q-text">Which English naturalist developed the theory of evolution?
+        <div class="options">
+          <span>a) Isaac Newton</span>
+          <span>b) Charles Darwin</span>
+          <span>c) Albert Einstein</span>
+          <span>d) Galileo Galilei</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">2.</div>
+      <div class="q-text">What is the Japanese high-speed rail network called?
+        <div class="options">
+          <span>a) Maglev</span>
+          <span>b) TGV</span>
+          <span>c) Shinkansen</span>
+          <span>d) Metro</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">3.</div>
+      <div class="q-text">Which disaster is measured on the Richter Scale?
+        <div class="options">
+          <span>a) Flood</span>
+          <span>b) Tornado</span>
+          <span>c) Drought</span>
+          <span>d) Earthquake</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">4.</div>
+      <div class="q-text">"The classroom was a zoo." This is an example of:
+        <div class="options">
+          <span>a) Simile</span>
+          <span>b) Metaphor</span>
+          <span>c) Personification</span>
+          <span>d) Hyperbole</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">5.</div>
+      <div class="q-text">Which of these is a man-made environmental disaster?
+        <div class="options">
+          <span>a) Tsunami</span>
+          <span>b) Oil Spill</span>
+          <span>c) Volcano</span>
+          <span>d) Cyclone</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">6.</div>
+      <div class="q-text">In a refrigerator, where is the heat released?
+        <div class="options">
+          <span>a) Inside the freezer</span>
+          <span>b) Through the door</span>
+          <span>c) Through coils at the back</span>
+          <span>d) Into the vegetable tray</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">7.</div>
+      <div class="q-text">Formula 1 cars use 'slick tyres' mainly to:
+        <div class="options">
+          <span>a) Look stylish</span>
+          <span>b) Increase grip on dry tracks</span>
+          <span>c) Drive in rain</span>
+          <span>d) Reduce noise</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">8.</div>
+      <div class="q-text">Who wrote the autobiography "Long Walk to Freedom"?
+        <div class="options">
+          <span>a) Mahatma Gandhi</span>
+          <span>b) Nelson Mandela</span>
+          <span>c) Maya Angelou</span>
+          <span>d) Barack Obama</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">9.</div>
+      <div class="q-text">A magnetic compass always points towards:
+        <div class="options">
+          <span>a) East</span>
+          <span>b) West</span>
+          <span>c) North</span>
+          <span>d) South</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">10.</div>
+      <div class="q-text">The synonym of 'Rapid' is:
+        <div class="options">
+          <span>a) Slow</span>
+          <span>b) Fast</span>
+          <span>c) Steady</span>
+          <span>d) Weak</span>
+        </div>
+      </div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B: FILL IN THE BLANKS / ONE WORD (10 Marks)</div>
+
+    <div class="question-row">
+      <div class="q-no">11.</div>
+      <div class="q-text">The largest living animal on Earth is the ________________________.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">12.</div>
+      <div class="q-text">________________________ is the cutting down of trees on a large scale.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">13.</div>
+      <div class="q-text">Unlike poles of a magnet _______________ each other.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">14.</div>
+      <div class="q-text">"As brave as a lion" is an example of a _______________.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">15.</div>
+      <div class="q-text">The cooling gas used inside a refrigerator is called _______________.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">16.</div>
+      <div class="q-text">Maglev trains float above the tracks using _______________ levitation.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">17.</div>
+      <div class="q-text">Giant waves caused by underwater earthquakes are called _______________.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">18.</div>
+      <div class="q-text">An _______________ is the story of a person's life written by themselves.</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">19.</div>
+      <div class="q-text">Give one antonym for the word 'Create'. Ans: _______________</div>
+      <div class="marks">[1]</div>
+    </div>
+    <div class="question-row">
+      <div class="q-no">20.</div>
+      <div class="q-text">The Great Barrier Reef is located in which country? Ans: _______________</div>
+      <div class="marks">[1]</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C: MATCH THE FOLLOWING (10 Marks)</div>
+    
+    <div class="question-row">
+      <div class="q-no">21.</div>
+      <div class="q-text">Match the term with its correct description:
+        <table class="match-table">
+          <tr>
+            <th>Column A</th>
+            <th>Column B</th>
+          </tr>
+          <tr>
+            <td>1. Benjamin Franklin</td>
+            <td>a. Study of air flow around a car</td>
+          </tr>
+          <tr>
+            <td>2. Aerodynamics</td>
+            <td>b. Imitates a sound (e.g., Boom)</td>
+          </tr>
+          <tr>
+            <td>3. Onomatopoeia</td>
+            <td>c. American inventor & writer</td>
+          </tr>
+          <tr>
+            <td>4. Pit Stop</td>
+            <td>d. Quick repair stop in F1 racing</td>
+          </tr>
+        </table>
+      </div>
+      <div class="marks">[4]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">22.</div>
+      <div class="q-text">Match the disaster with its cause/effect:
+        <table class="match-table">
+          <tr>
+            <th>Column A</th>
+            <th>Column B</th>
+          </tr>
+          <tr>
+            <td>1. Drought</td>
+            <td>a. Floating layer of oil on water</td>
+          </tr>
+          <tr>
+            <td>2. Oil Spill</td>
+            <td>b. Shortage of water & food</td>
+          </tr>
+          <tr>
+            <td>3. Deforestation</td>
+            <td>c. Uncontrolled raging fire in forests</td>
+          </tr>
+          <tr>
+            <td>4. Wildfire</td>
+            <td>d. Loss of habitat for wildlife</td>
+          </tr>
+        </table>
+      </div>
+      <div class="marks">[4]</div>
+    </div>
+
+    <div class="question-row">
+      <div class="q-no">23.</div>
+      <div class="q-text">
+        Identify the correct pair (Circle the odd one out):<br>
+        a) North Pole - South Pole<br>
+        b) Happy - Sad (Antonyms)<br>
+        c) Fast - Rapid (Antonyms)<br>
+        d) Compressor - Refrigerator
+      </div>
+      <div class="marks">[2]</div>
+    </div>
+
+    <!-- SECTION D -->
+    <div class="section-header">SECTION D: SHORT ANSWER QUESTIONS (20 Marks)</div>
+
+    <div class="question-row">
+      <div class="q-no">24.</div>
+      <div class="q-text">What is the difference between a 'Biography' and an 'Autobiography'?</div>
+      <div class="marks">[2]</div>
+    </div>
+    <div class="question-row" style="height: 60px;"></div> <!-- Space for answer -->
+
+    <div class="question-row">
+      <div class="q-no">25.</div>
+      <div class="q-text">Explain how a 'Simile' is different from a 'Metaphor' with one example each.</div>
+      <div class="marks">[3]</div>
+    </div>
+    <div class="question-row" style="height: 80px;"></div>
+
+    <div class="question-row">
+      <div class="q-no">26.</div>
+      <div class="q-text">Why are Bullet Trains considered energy efficient for long-distance travel?</div>
+      <div class="marks">[3]</div>
+    </div>
+    <div class="question-row" style="height: 80px;"></div>
+
+    <div class="question-row">
+      <div class="q-no">27.</div>
+      <div class="q-text">Define 'Industrial Disaster' and give one reason why it happens.</div>
+      <div class="marks">[3]</div>
+    </div>
+    <div class="question-row" style="height: 80px;"></div>
+
+    <div class="question-row">
+      <div class="q-no">28.</div>
+      <div class="q-text">How does a refrigerator keep food fresh? (Explain the role of the refrigerant briefly).</div>
+      <div class="marks">[4]</div>
+    </div>
+    <div class="question-row" style="height: 100px;"></div>
+
+    <div class="question-row">
+      <div class="q-no">29.</div>
+      <div class="q-text"><strong>Picture Study:</strong> Imagine you see a sign with a "Skull and Crossbones" near a factory. What does it warn you about? Name two safety measures factories must take.</div>
+      <div class="marks">[5]</div>
+    </div>
+    <div class="question-row" style="height: 100px;"></div>
+
+  </div>
+
+</body>
+</html>
